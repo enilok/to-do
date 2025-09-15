@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100px;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+#header {
+    height: 10vh;
+    width: 100vh;
+    color: #3396D3;
+    font-size: 50px;
+    padding-bottom: 50px;
+    margin-bottom: 10px;
+}
+
+#main {
+    width: 200vh;
+    margin: auto;
+    height: 100vh;
+    background-image: url(../img/flat-lay-notebook-with-list-desk.jpg);
+    background-size: cover;
+}
+
+#flex {
+    padding: 200px;
+}
+
+.text {
+    width: 400px;
+    height: 50px;
+}
+
+#submit {
+    color: aliceblue;
+    background-color: #000000;
+    height: 4vh;
+    width: 10vh;
+    margin-left: 5px;
+}
+
+#list {
+    padding-left: 20px;
+    list-style-position: inside;
+    font-size: 20px;
+    color: #112A46;
+    margin-left: 50px;
+}
+
+#bgInput {
+    display: none;
+}

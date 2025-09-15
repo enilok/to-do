@@ -1,0 +1,51 @@
+# To-Do List App
+
+A simple, interactive To-Do List web application built with HTML, CSS, JavaScript, and jQuery.
+
+## Features
+
+- Add tasks to your to-do list
+- Mark tasks as complete or delete them (with icons)
+- Change the background image of the page
+- Responsive and user-friendly interface
+
+## Getting Started
+
+### Prerequisites
+
+- A modern web browser (Chrome, Firefox, Edge, etc.)
+
+### Installation
+
+1. **Clone or download** this repository to your local machine.
+2. Make sure the following folder structure is present:
+    ```
+    todo/
+    ├── css/
+    │   └── style.css
+    ├── img/
+    │   ├── check.png
+    │   ├── reject.png
+    │   └── flat-lay-notebook-with-list-desk.jpg
+    ├── js/
+    │   ├── jquery-3.7.1.js
+    │   └── script.js
+    └── index.html
+    ```
+3. Open `index.html` in your browser.
+
+## Usage
+
+1. Enter your task in the input box.
+2. Click **Add Me** to add the task to your list.
+3. Use the check and reject icons to mark tasks as complete or delete them.
+4. Click **Change Background** to select a new background image for the page.
+
+## Customization
+
+- You can change the default background image by replacing the file in `img/` and updating the CSS.
+- Modify `style.css` for further styling.
+
+## License
+
+This project is for educational
